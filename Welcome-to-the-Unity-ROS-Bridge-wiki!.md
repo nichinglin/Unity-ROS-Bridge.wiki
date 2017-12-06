@@ -1,5 +1,3 @@
-Welcome to the Unity-ROS-Bridge wiki!
-
 # Before Playing Unity-ROS-Bridge
 ### Import websocket-sharp.dll
 1. Open a new Unity project
